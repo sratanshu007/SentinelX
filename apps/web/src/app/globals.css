@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --sx-bg: #080D18;
+  --sx-sidebar: #0D1422;
+  --sx-card: #111B2D;
+  --sx-surface: #172338;
+  --sx-accent: #38BDF8;
+  --sx-secondary: #818CF8;
+  --sx-success: #22C55E;
+  --sx-warning: #F59E0B;
+  --sx-critical: #EF4444;
+  --sx-ink: #F1F5F9;
+  --sx-muted: #94A3B8;
+}
+
+html, body {
+  background-color: #080D18;
+  color: #F1F5F9;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+* {
+  border-color: #1E2D45;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D1422;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #233554;
+  border-radius: 9999px;
+}
+
+.react-flow__controls button {
+  background-color: #172338 !important;
+  color: #F1F5F9 !important;
+  border-color: #2A3F5F !important;
+}
+
+.react-flow__minimap {
+  background-color: #0D1422 !important;
+}
